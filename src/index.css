@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "kurenai";
+  src: url("/fonts/ZenKurenaido-Regular.ttf");
+}
+*{
+  font-family: "kurenai";
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+html{
+  font-size: 16px;
+}
+a{
+  text-decoration: none;
+}

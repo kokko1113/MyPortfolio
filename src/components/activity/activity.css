@@ -1,0 +1,54 @@
+.title{
+    font-size: 2rem;
+    margin: 40px;
+    text-align: center;
+}
+.activity{
+    position: relative;
+    padding: 40px 20px;
+    margin-left: 30px;
+}
+.activity::after{
+    content: "";
+    width: 3px;
+    height: 100%;
+    background: gray;
+    position: absolute;
+    top: 0;
+    left: 0;
+    translate: -50% 0;
+}
+.activity::before{
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 7px solid gray;
+    background: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    translate: -50% 55px;
+    z-index: 100;
+}
+.act-date{
+    margin-right: 20px;
+    font-size: 1.5rem;
+}
+.act-title{
+    font-size: 1.5rem;
+    margin: 5px;
+}
+.act-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.act-img{
+    height: 180px;
+}
+.act-text{
+    display: flex;
+    flex-wrap: wrap;
+    width: 55%;
+}
