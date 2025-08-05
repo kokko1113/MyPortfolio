@@ -1,7 +1,15 @@
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .profile{
     display: flex;
     justify-content: space-between;
-    padding: 60px 80px 0px 80px;
+    align-items: center;
+    width: 80%;
+    margin-top: 70px;
 }
 .prof-img{
     width: 250px;
@@ -17,7 +25,7 @@
 .prof-t-name{
     font-weight: 500;
     padding: 5px 30px;
-    font-size: 40px;
+    font-size: 2.5rem;
 }
 .prof-t-text p{
     margin: 8px;
@@ -27,13 +35,13 @@
     flex-direction: column;
     align-items: center;
 }
-section{
-    padding: 50px 20px 0px 20px;
+.sections section{
+    width: 90%;
+    padding-top: 50px;
 }
 .sec-title{
     font-weight: 500;
-    font-size: 30px;
-    padding: 0px 70px;
+    font-size: 2rem;
     margin-bottom: 20px;
     text-align: center;
 }
@@ -48,9 +56,6 @@ section{
     justify-content: center;
     align-items: center;
     width: 50%;
-}
-.text p{
-    margin: 8px;
 }
 .img{
     width: 40%;
@@ -68,4 +73,31 @@ section{
 .btn:hover{
     color: white;
     background: rgb(233, 94, 48);
+}
+
+@media screen and (max-width:480px) {
+    .profile{
+        flex-direction: column;
+        width: 90%;
+        margin-top: 30px;
+    }
+    .prof-text{
+        margin: 30px;
+    }
+    .sec-title{
+        margin-bottom: 10px;
+    }
+    .exp{
+        flex-direction: column ;
+        align-items: center;
+    }
+    .exp *{
+        margin: 10px;
+    }
+    .text{
+        width: 100%;
+    }
+    .img{
+        width: 90%;
+    }
 }

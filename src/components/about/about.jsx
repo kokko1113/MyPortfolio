@@ -42,9 +42,9 @@ export const About = ({ }) => {
                 </section>
 
                 <section className='web'>
-                    <p className='sec-title'>実績</p>
+                    <p className='sec-title'>資格・実績</p>
                     <div className='exp'>
-                        <img className='img' src="./images/image.png" alt="" />
+                        {/* <img className='img' src="./images/image.png" alt="" /> */}
                         <div className='text'>
                             <p>情報技術検定3級</p>
                             <p>リスニング英語検定1級</p>

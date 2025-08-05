@@ -18,7 +18,7 @@ export const Activity = ({ }) => {
             </div>
         </section>
         <section className="activity">
-            <p className='act-title'><span className='act-date'>2024.11</span>第62回技能五輪全国大会</p>
+            <p className='act-title'><span className='act-date'>2024.11</span>技能五輪全国大会</p>
             <div className="act-content">
                 <img className="act-img" src="./images/image.png" alt="" />
                 <div className="act-text">
